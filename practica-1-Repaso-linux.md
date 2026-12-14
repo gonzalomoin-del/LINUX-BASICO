@@ -63,5 +63,5 @@ Con el comando `who` miramos los usuarios conectados
 
 Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@192.168.1.34`y ya estaríamos como heidi
 
-![heidi](img/heidi.png)
+![heidi](img/Heidi.png)
 
