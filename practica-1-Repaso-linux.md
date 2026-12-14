@@ -27,4 +27,4 @@
 1. Se ejecuta `sudo apt install openssh-server` para instalar el servidor OpenSSH.
 2. Se comprueba el estado del servicio mediante `systemctl status ssh`, verificando que `ssh.service` aparece como `active running`, `enabled` y escuchando en el puerto `22`.
 
-![Instalación y estado de SSH](img/ssh-instalado.png)
+![Instalación y estado de SSH](img/instalaciónssh.png)
