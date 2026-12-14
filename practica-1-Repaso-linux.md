@@ -37,7 +37,7 @@ En la imagen se ve el usuario root
 ![Usuarios creados en el sistema](img/usuarios-creados.png)
 
 ### 5. Cambio del nombre del host
-1. Usamos el comando `hostname gonzalo` desde la terminal como `root` para cambiar el nombre.
+1. Usamos el comando `hostnamectl set-hostname gonzalo` desde la terminal como `root` para cambiar el nombre.
 2. Debemos cerrar el terminal y abrirlo de nuevo y ya tendríamos el nombre de host cambiado.
 
 ![Ejecución de hostname gonzalo](img/cambio-nombre.png)
