@@ -53,3 +53,6 @@ Desde el equipo anfitrión en PowerShell se conecta por SSH a la máquina virtua
 Para crear el usuario heidi desde nuestra maquina anfitriona desde shh usamos el comando `adduser heidi` previamente debemos entrar en root con su - 
 
 ![Creación de Heidi](img/creacion-usuario-heidi.png)
+
+### Usuarios conectados
+Con el comando `who` miramos los usuarios conectados
