@@ -86,3 +86,19 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 ![capacidad](img/capacidad.png)
 ### Tamaño ocupado de los usuarios que hay /home (usuario y heidi):
 ![Tamaño](img/du.png)
+
+# Red
+
+### IP: 
+
+### Estática o fija: 
+
+### Puerta de enlace: 
+
+### DNS: 
+
+### Ping a la puerta de enlace: 
+
+### Ping al 8.8.8.8 
+
+### Ping a google.es
