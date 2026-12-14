@@ -1,36 +1,13 @@
 # Instalación de Debian 13 — 1.º ASIR
 
-Documentación del ejercicio de instalación de **Debian 13** en máquina virtual (VirtualBox) para el módulo de 1.º de ASIR.
-
-## Requisitos del enunciado (según lo indicado)
-- Crear los usuarios indicados (`usuario` y `root`, con la contraseña especificada en el enunciado).
-- Configurar al menos tres particiones: `/`, `/home` y Swap (área de intercambio).
-
-## Entorno de pruebas
-- **Sistema operativo:** Debian 13
-- **Virtualización:** VirtualBox (`SCSI3 (0,0,0) (sda) - 21.5 GB ATA VBOX HARDDISK`)
-- **Capturas incluidas en `img/`:**
-  - `img/particion.png`
-  - `img/eleccion de disco.png`
-  - `img/primer disco.png`
-  - `img/segundo disco.png`
-  - `img/tercer disco.png`
-  - `img/creacion de particiones.png`
-  - `img/todos los discos creados.png`
-  - `img/nuevo usuario.png`
-  - `img/poner nombre root.png`
-
-## Descripción del procedimiento
-
 ### 1. Configuración de usuario y red (según capturas disponibles)
-1. En la pantalla **Configurar usuarios y contraseñas** (`nuevo usuario.png`), se introduce `usuario` en el campo *Nombre completo para el nuevo usuario*.
-2. En la pantalla **Configurar la red** (`poner nombre root.png`), se introduce `root` como *Nombre de la máquina*.
-
-![Nuevo usuario](img/nuevo%20usuario.png)
+1. En la pantalla **Configurar la red** , se introduce `root` como *Nombre de la máquina*.
+2. En la pantalla **Configurar usuarios y contraseñas**, se introduce `usuario` en el campo *Nombre completo para el nuevo usuario*.
 ![Nombre de la máquina](img/poner%20nombre%20root.png)
+![Nuevo usuario](img/nuevo%20usuario.png)
 
 ### 2. Particionado del disco
-1. En **Particionado de discos** (`particion.png` y `eleccion de disco.png`), se accede al asistente de particionado y a las opciones de tipo de partición / sistema de ficheros.
+1. En **Particionado de discos** , se accede al asistente de particionado y a las opciones de tipo de partición / sistema de ficheros donde elegimos la partición de forma manual.
 2. Se configuran tres particiones primarias en el disco `sda`:
    - **Partición #1** (`primer disco.png`): sistema de ficheros `ext4` transaccional montado en `/`.
    - **Partición #2** (`segundo disco.png`): sistema de ficheros `ext4` transaccional montado en `/home`.
