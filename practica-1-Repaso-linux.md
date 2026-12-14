@@ -58,3 +58,10 @@ Para crear el usuario heidi desde nuestra maquina anfitriona desde shh usamos el
 Con el comando `who` miramos los usuarios conectados
 
 ![Usuarios conectados](img/usuarios-conectados.png)
+
+### Entrar como Heidi
+
+Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@192.168.1.34`y ya estaríamos como heidi
+
+![heidi](img/heidi.png)
+
