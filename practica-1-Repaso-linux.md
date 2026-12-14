@@ -56,4 +56,5 @@ Para crear el usuario heidi desde nuestra maquina anfitriona desde shh usamos el
 
 ### Usuarios conectados
 Con el comando `who` miramos los usuarios conectados
+
 ![Usuarios conectados](img/usuarios-conectados.png)
