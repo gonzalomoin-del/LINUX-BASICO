@@ -1,1 +1,35 @@
+# Instalación de Debian 13 — 1.º ASIR
 
+Documentación del ejercicio de instalación de **Debian 13** en máquina virtual (VirtualBox) para el módulo de 1.º de ASIR.
+
+## Requisitos del enunciado
+- Crear los usuarios indicados (`usuario` y `root`, con la contraseña especificada en el enunciado).
+- Configurar al menos tres particiones: `/`, `/home` y Swap (área de intercambio).
+
+
+### 1. Configuración de usuario y red
+1. En la pantalla **Configurar usuarios y contraseñas** (`nuevo usuario.png`), se introduce `usuario` en el campo *Nombre completo para el nuevo usuario*.
+2. En la pantalla **Configurar la red** (`poner nombre root.png`), se introduce `root` como *Nombre de la máquina*.
+3. *(Pendiente de completar/verificar con tus capturas o notas)*: configuración de contraseñas y cuentas de usuario según el enunciado completo.
+
+![Nuevo usuario](nuevo%20usuario.png)
+![Nombre de la máquina](poner%20nombre%20root.png)
+
+### 2. Particionado del disco
+1. En **Particionado de discos** (`particion.png` y `eleccion de disco.png`), se accede al asistente de particionado y a las opciones de tipo de partición / sistema de ficheros.
+2. Se configuran tres particiones primarias en el disco `sda`:
+   - **Partición #1** (`primer disco.png`): sistema de ficheros `ext4` transaccional montado en `/`.
+   - **Partición #2** (`segundo disco.png`): sistema de ficheros `ext4` transaccional montado en `/home`.
+   - **Partición #3** (`tercer disco.png`): configurada como `área de intercambio` (`intercambio`).
+3. En las capturas de resumen del particionado se muestran las tres particiones primarias (`/` en `ext4`, `/home` en `ext4` e `intercambio`), con los siguientes tamaños registrados en cada captura:
+   - En `creacion de particiones.png`: `#1` de `10.0 GB` (`/`), `#2` de `5.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
+   - En `todos los discos creados.png`: `#1` de `7.0 GB` (`/`), `#2` de `8.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
+   - *(Indica aquí cuál es la configuración definitiva que aplicaste al finalizar)*: `[...]`.
+
+![Particionado](particion.png)
+![Elección de disco](eleccion%20de%20disco.png)
+![Partición 1](primer%20disco.png)
+![Partición 2](segundo%20disco.png)
+![Partición 3](tercer%20disco.png)
+![Creación de particiones](creacion%20de%20 particiones.png)
+![Todos los discos creados](todos%20los%20discos%20creados.png)
