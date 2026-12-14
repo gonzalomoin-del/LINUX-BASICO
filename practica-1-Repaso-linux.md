@@ -67,3 +67,23 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 
 ### Terminal
 ![tty](img/tty.png)
+
+# Características del servidor remoto
+
+### Fecha actual en formato Día-mes-año: 
+
+### Versión de Debian: 
+
+### Núcleo: 
+
+### Memoria RAM libre: 
+
+### Tipo de CPU y núcleos: 
+
+### Disco duro y capacidad: 
+
+### Capacidad libre del punto de montaje de /: 
+
+### Capacidad libre del punto de montaje /home: 
+
+### Tamaño ocupado de los usuarios que hay /home (usuario y heidi):
