@@ -90,15 +90,16 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 # Red
 
 ### IP: 
-
+![IP](img/ip.png)
 ### Estática o fija: 
-
+![Estatica](img/estatica.png)
 ### Puerta de enlace: 
-
+![Puerta](img/puerta.png)
 ### DNS: 
-
+![DNS](img/dns.png)
 ### Ping a la puerta de enlace: 
-
+![ping Puerta enlace](img/ping-1.png)
 ### Ping al 8.8.8.8 
-
+![Ping Google](img/ping-2.png)
 ### Ping a google.es
+![Google](img/ping-3.png)
