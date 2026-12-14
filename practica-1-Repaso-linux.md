@@ -71,19 +71,18 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 # Características del servidor remoto
 
 ### Fecha actual en formato Día-mes-año: 
-
+![fecha](img/date.png)
 ### Versión de Debian: 
-
+![version](img/version.png)
 ### Núcleo: 
-
+![nucleo](img/nucleo.png)
 ### Memoria RAM libre: 
-
+![tty](img/tty.png)
 ### Tipo de CPU y núcleos: 
-
+![RAM](img/memoria.png)
 ### Disco duro y capacidad: 
-
-### Capacidad libre del punto de montaje de /: 
-
-### Capacidad libre del punto de montaje /home: 
-
+![Disco](img/disco duro.png)
+### Capacidad libre del punto de montaje de / y /home: 
+![capacidad](img/capacidad.png)
 ### Tamaño ocupado de los usuarios que hay /home (usuario y heidi):
+![Tamaño](img/du.png)
