@@ -9,12 +9,12 @@
 ### 2. Particionado del disco
 1. En **Particionado de discos** , se accede al asistente de particionado y a las opciones de tipo de partición / sistema de ficheros donde elegimos la partición de forma manual.
 2. Se configuran tres particiones primarias en el disco `sda`:
-   - **Partición #1** (`primer disco.png`): sistema de ficheros `ext4` transaccional montado en `/`.
-   - **Partición #2** (`segundo disco.png`): sistema de ficheros `ext4` transaccional montado en `/home`.
-   - **Partición #3** (`tercer disco.png`): configurada como `área de intercambio` (`intercambio`).
+  - **Partición #1** (`primer disco.png`): sistema de ficheros `ext4` transaccional montado en `/`.
+  - **Partición #2** (`segundo disco.png`): sistema de ficheros `ext4` transaccional montado en `/home`.
+  - **Partición #3** (`tercer disco.png`): configurada como `área de intercambio` (`intercambio`).
 3. En las capturas de resumen del particionado se muestran las tres particiones primarias (`/` en `ext4`, `/home` en `ext4` e `intercambio`), con los siguientes tamaños registrados en cada captura:
-   - En `creacion de particiones.png`: `#1` de `10.0 GB` (`/`), `#2` de `5.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
-   - En `todos los discos creados.png`: `#1` de `7.0 GB` (`/`), `#2` de `8.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
+  - En `creacion de particiones.png`: `#1` de `10.0 GB` (`/`), `#2` de `5.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
+  - En `todos los discos creados.png`: `#1` de `7.0 GB` (`/`), `#2` de `8.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
 
 ![Particionado](img/particion.png)
 ![Elección de disco](img/eleccion%20de%20disco.png)
@@ -23,3 +23,9 @@
 ![Partición 3](img/tercer%20disco.png)
 ![Creación de particiones](img/creacion%20de%20particiones.png)
 ![Todos los discos creados](img/todos%20los%20discos%20creados.png)
+
+### 3. Instalación y verificación del servidor SSH
+1. Se ejecuta `sudo apt install openssh-server` para instalar el servidor OpenSSH.
+2. Se comprueba el estado del servicio mediante `systemctl status ssh`, verificando que `ssh.service` aparece como `active running`, `enabled` y escuchando en el puerto `22`.
+
+![Instalación y estado de SSH](img/ssh-instalado.png)
