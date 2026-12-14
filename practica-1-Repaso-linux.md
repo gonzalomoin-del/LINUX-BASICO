@@ -21,7 +21,6 @@
 ![Partición 1](img/primer%20disco.png)
 ![Partición 2](img/segundo%20disco.png)
 ![Partición 3](img/tercer%20disco.png)
-![Creación de particiones](img/creacion%20de%20particiones.png)
 ![Todos los discos creados](img/todos%20los%20discos%20creados.png)
 
 ### 3. Instalación y verificación del servidor SSH
