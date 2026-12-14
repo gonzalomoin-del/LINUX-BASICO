@@ -48,3 +48,8 @@ En la imagen se ve el usuario root
 Desde el equipo anfitrión en PowerShell se conecta por SSH a la máquina virtual `ssh usuario@192.168.1.34`, confirmando la huella del servidor y accediendo a la sesión de `usuario` en `gonzalo`.
 
 ![Conexión por SSH](img/conectado-ssh.png)
+
+### Crear usuario Heidi
+Para crear el usuario heidi desde nuestra maquina anfitriona desde shh usamos el comando `adduser heidi` previamente debemos entrar en root con su - 
+
+
