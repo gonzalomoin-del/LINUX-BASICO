@@ -28,3 +28,10 @@
 2. Se comprueba el estado del servicio mediante `systemctl status ssh`, verificando que `ssh.service` aparece como `active running`, `enabled` y escuchando en el puerto `22`.
 
 ![Instalación y estado de SSH](img/instalacionssh.png)
+
+### 4. Usuarios en el sistema
+Elegí `cat /etc/passwd` porque muestra todas las entradas de usuario completas sin filtrar, permitiendo ver a la vez `root` y las numerosas cuentas internas o de servicios que crea el sistema.
+
+En la imagen se ve el usuario root 
+
+![Usuarios creados en el sistema](img/usuarios-creados.png)
