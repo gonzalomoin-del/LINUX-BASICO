@@ -81,7 +81,7 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 ### Tipo de CPU y núcleos: 
 ![RAM](img/memoria.png)
 ### Disco duro y capacidad: 
-![Disco](img/disco duro.png)
+![Disco](img/disco-duro.png)
 ### Capacidad libre del punto de montaje de / y /home: 
 ![capacidad](img/capacidad.png)
 ### Tamaño ocupado de los usuarios que hay /home (usuario y heidi):
