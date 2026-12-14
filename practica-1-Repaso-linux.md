@@ -42,3 +42,5 @@ En la imagen se ve el usuario root
 
 ![Ejecución de hostname gonzalo](img/cambio-nombre.png)
 ![Nombre de host actualizado en la terminal](img/cambio-nombre-2.png)
+
+# 2. Acceso remoto
