@@ -65,3 +65,5 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 
 ![heidi](img/Heidi.png)
 
+### Terminal
+![tty](img/tty.png)
