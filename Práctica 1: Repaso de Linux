@@ -2,18 +2,32 @@
 
 Documentación del ejercicio de instalación de **Debian 13** en máquina virtual (VirtualBox) para el módulo de 1.º de ASIR.
 
-## Requisitos del enunciado
+## Requisitos del enunciado (según lo indicado)
 - Crear los usuarios indicados (`usuario` y `root`, con la contraseña especificada en el enunciado).
 - Configurar al menos tres particiones: `/`, `/home` y Swap (área de intercambio).
 
+## Entorno de pruebas
+- **Sistema operativo:** Debian 13
+- **Virtualización:** VirtualBox (`SCSI3 (0,0,0) (sda) - 21.5 GB ATA VBOX HARDDISK`)
+- **Capturas incluidas en `img/`:**
+  - `img/particion.png`
+  - `img/eleccion de disco.png`
+  - `img/primer disco.png`
+  - `img/segundo disco.png`
+  - `img/tercer disco.png`
+  - `img/creacion de particiones.png`
+  - `img/todos los discos creados.png`
+  - `img/nuevo usuario.png`
+  - `img/poner nombre root.png`
 
-### 1. Configuración de usuario y red
+## Descripción del procedimiento
+
+### 1. Configuración de usuario y red (según capturas disponibles)
 1. En la pantalla **Configurar usuarios y contraseñas** (`nuevo usuario.png`), se introduce `usuario` en el campo *Nombre completo para el nuevo usuario*.
 2. En la pantalla **Configurar la red** (`poner nombre root.png`), se introduce `root` como *Nombre de la máquina*.
-3. *(Pendiente de completar/verificar con tus capturas o notas)*: configuración de contraseñas y cuentas de usuario según el enunciado completo.
 
-![Nuevo usuario](nuevo%20usuario.png)
-![Nombre de la máquina](poner%20nombre%20root.png)
+![Nuevo usuario](img/nuevo usuario.png)
+![Nombre de la máquina](img/poner nombre root.png)
 
 ### 2. Particionado del disco
 1. En **Particionado de discos** (`particion.png` y `eleccion de disco.png`), se accede al asistente de particionado y a las opciones de tipo de partición / sistema de ficheros.
@@ -24,12 +38,11 @@ Documentación del ejercicio de instalación de **Debian 13** en máquina virtua
 3. En las capturas de resumen del particionado se muestran las tres particiones primarias (`/` en `ext4`, `/home` en `ext4` e `intercambio`), con los siguientes tamaños registrados en cada captura:
    - En `creacion de particiones.png`: `#1` de `10.0 GB` (`/`), `#2` de `5.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
    - En `todos los discos creados.png`: `#1` de `7.0 GB` (`/`), `#2` de `8.0 GB` (`/home`) y `#3` de `6.5 GB` (`intercambio`).
-   - *(Indica aquí cuál es la configuración definitiva que aplicaste al finalizar)*: `[...]`.
 
-![Particionado](particion.png)
-![Elección de disco](eleccion%20de%20disco.png)
-![Partición 1](primer%20disco.png)
-![Partición 2](segundo%20disco.png)
-![Partición 3](tercer%20disco.png)
-![Creación de particiones](creacion%20de%20 particiones.png)
-![Todos los discos creados](todos%20los%20discos%20creados.png)
+![Particionado](img/particion.png)
+![Elección de disco](img/eleccion de disco.png)
+![Partición 1](img/primer disco.png)
+![Partición 2](img/segundo disco.png)
+![Partición 3](img/tercer disco.png)
+![Creación de particiones](img/creacion de particiones.png)
+![Todos los discos creados](img/todos los discos creados.png)
