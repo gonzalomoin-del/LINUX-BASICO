@@ -136,3 +136,9 @@ Volvemos a entrar en .bashrc y añadimos al final las dos lineas de comando y se
 Salimos de heidi y volvemos a entrar para visualizar los nuevos ficheros que se han creado en este caso se ha creado `.bash_history` 
 
 ![nuevos](img/ls.png)
+
+Visualiza el historial: `history`
+![histroial](img/historial.png)
+
+
+
