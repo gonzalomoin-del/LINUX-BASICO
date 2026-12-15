@@ -118,15 +118,21 @@ Para ver todos los archivos incluso los ocultos ususamos el comando `ls -la`
 * **`.bash_logout`**: Se ejecuta de forma automática en el momento en que el usuario cierra una *shell* Bash de inicio de sesión mediante `exit`. Permite automatizar tareas de limpieza y privacidad al desconectarse, como borrar la pantalla de la consola o eliminar archivos temporales de la sesión.
 
 Hacemos una copia de .bashrc y lo llamamos .bashrc-ORIGINAL con el comando `cp`
+
 ![copia](img/copia.png)
+
 Entramos en .bashrc y en la ultima fila añadimos las 3 lineas de comando para que nos de el mensaje
+
 ![bash](img/nombre.png)
 
 Despues reiniciamos y ponemos el comando `source ~/.bashrc` y nos enseña el mensaje.
+
 ![bash](img/bash.png)
 
 Volvemos a entrar en .bashrc y añadimos al final las dos lineas de comando y se crea la relación
+
 ![fecha](img/fecha.png)
 
 Salimos de heidi y volvemos a entrar para visualizar los nuevos ficheros que se han creado en este caso se ha creado `.bash_history` 
+
 ![nuevos](img/ls.png)
