@@ -116,3 +116,17 @@ Para ver todos los archivos incluso los ocultos ususamos el comando `ls -la`
 * **`.profile`**: Se carga una única vez al iniciar sesión en el sistema, como al conectarse por SSH o entrar en consola. Se utiliza fundamentalmente para establecer las variables de entorno globales del usuario y preparar su sesión antes de lanzar el entorno gráfico o el intérprete de comandos.
 
 * **`.bash_logout`**: Se ejecuta de forma automática en el momento en que el usuario cierra una *shell* Bash de inicio de sesión mediante `exit`. Permite automatizar tareas de limpieza y privacidad al desconectarse, como borrar la pantalla de la consola o eliminar archivos temporales de la sesión.
+
+### 2. Mensajes de bienvenida y fecha en `~/.bashrc`
+Se añadieron al final de `~/.bashrc` las instrucciones `echo` para mostrar el usuario (`$USER`), el nombre del servidor (`$(hostname)`) y la fecha (`$(date +%d-%m-%Y)`).
+![bash](img/nombre.png)
+### 3. Recarga de la configuración
+* **Opción a):** Cerrar la sesión o terminal y volver a loguearse para que Bash lea la configuración al iniciar.
+* **Opción b):** Ejecutar `source ~/.bashrc` para aplicar los cambios al instante en la sesión actual sin reiniciar.
+![bash](img/bash.png)
+### 4. Alias personalizados (`Fecha` y `Limpiar`)
+Se añadieron al final de `~/.bashrc` los alias `Fecha` (`date +%d-%m-%Y`) y `Limpiar` (`history -c && clear`), recargando después con `source ~/.bashrc` para comprobar su funcionamiento.
+![fecha](img/fecha.png)
+### 5. Nuevo inicio de sesión y ficheros ocultos
+Tras salir (`exit`) y volver a entrar como `heidi`, al listar con `ls -la` aparecen o se actualizan elementos como `.bash_history`, `.local`, `.bashrc.ORIGINAL` y el propio `.bashrc` modificado.
+![bash](img/bash-historial.png)
