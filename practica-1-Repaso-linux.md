@@ -138,7 +138,11 @@ Salimos de heidi y volvemos a entrar para visualizar los nuevos ficheros que se 
 ![nuevos](img/ls.png)
 
 Visualiza el historial: `history`
+
 ![histroial](img/historial.png)
 
+Visualiza lo que hay dentro de fichero .bash_history 
+
+![histroial](img/cat-history.png)
 
 
