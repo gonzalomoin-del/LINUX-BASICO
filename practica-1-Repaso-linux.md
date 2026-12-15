@@ -162,7 +162,7 @@ Crear baseDatos con `mkdir`
 
  Crear crearCopias.sh
 
-  ![(img/.png)
+  ![SH](img/crear-sh.png)
 
   Visualiza la copia creada
 
