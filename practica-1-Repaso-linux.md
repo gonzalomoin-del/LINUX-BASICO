@@ -103,3 +103,16 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 ![Ping Google](img/ping-2.png)
 ### Ping a google.es
 ![Google](img/ping-3.png)
+
+# Directorios, ficheros y permisos. 
+
+Para ver todos los archivos incluso los ocultos ususamos el comando `ls -la` 
+![archivos](img/ls.png)
+
+### Ficheros ocultos de configuración en Bash
+
+* **`.bashrc`**: Se ejecuta automáticamente cada vez que se abre una nueva terminal o *shell* Bash interactiva que no es de inicio de sesión. Su función principal es personalizar el entorno de trabajo diario del usuario, definiendo alias de comandos, colores de la terminal, apariencia del *prompt*, historial, funciones y opciones de autocompletado.
+
+* **`.profile`**: Se carga una única vez al iniciar sesión en el sistema, como al conectarse por SSH o entrar en consola. Se utiliza fundamentalmente para establecer las variables de entorno globales del usuario y preparar su sesión antes de lanzar el entorno gráfico o el intérprete de comandos.
+
+* **`.bash_logout`**: Se ejecuta de forma automática en el momento en que el usuario cierra una *shell* Bash de inicio de sesión mediante `exit`. Permite automatizar tareas de limpieza y privacidad al desconectarse, como borrar la pantalla de la consola o eliminar archivos temporales de la sesión.
