@@ -117,16 +117,16 @@ Para ver todos los archivos incluso los ocultos ususamos el comando `ls -la`
 
 * **`.bash_logout`**: Se ejecuta de forma automática en el momento en que el usuario cierra una *shell* Bash de inicio de sesión mediante `exit`. Permite automatizar tareas de limpieza y privacidad al desconectarse, como borrar la pantalla de la consola o eliminar archivos temporales de la sesión.
 
-### 2. Mensajes de bienvenida y fecha en `~/.bashrc`
-Se añadieron al final de `~/.bashrc` las instrucciones `echo` para mostrar el usuario (`$USER`), el nombre del servidor (`$(hostname)`) y la fecha (`$(date +%d-%m-%Y)`).
+Hacemos una copia de .bashrc y lo llamamos .bashrc-ORIGINAL con el comando `cp`
+![copia](img/copia.png)
+Entramos en .bashrc y en la ultima fila añadimos las 3 lineas de comando para que nos de el mensaje
 ![bash](img/nombre.png)
-### 3. Recarga de la configuración
-* **Opción a):** Cerrar la sesión o terminal y volver a loguearse para que Bash lea la configuración al iniciar.
-* **Opción b):** Ejecutar `source ~/.bashrc` para aplicar los cambios al instante en la sesión actual sin reiniciar.
+
+Despues reiniciamos y ponemos el comando `source ~/.bashrc` y nos enseña el mensaje.
 ![bash](img/bash.png)
-### 4. Alias personalizados (`Fecha` y `Limpiar`)
-Se añadieron al final de `~/.bashrc` los alias `Fecha` (`date +%d-%m-%Y`) y `Limpiar` (`history -c && clear`), recargando después con `source ~/.bashrc` para comprobar su funcionamiento.
+
+Volvemos a entrar en .bashrc y añadimos al final las dos lineas de comando y se crea la relación
 ![fecha](img/fecha.png)
-### 5. Nuevo inicio de sesión y ficheros ocultos
-Tras salir (`exit`) y volver a entrar como `heidi`, al listar con `ls -la` aparecen o se actualizan elementos como `.bash_history`, `.local`, `.bashrc.ORIGINAL` y el propio `.bashrc` modificado.
-![bash](img/bash-historial.png)
+
+Salimos de heidi y volvemos a entrar para visualizar los nuevos ficheros que se han creado en este caso se ha creado `.bash_history` 
+![nuevos](img/ls.png)
