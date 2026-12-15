@@ -153,3 +153,32 @@ Mi promt ahora mismo es `heidi@gonzalo` ya que estoy en el usuario heidi dentro 
  Accede al fichero .bashrc
 
  ![cap](img/cap.png)
+
+### Estando como root
+
+Crear baseDatos con `mkdir`
+ 
+ ![mkdir](img/mkdir.png)
+
+ Crear crearCopias.sh
+
+  ![(img/.png)
+
+  Visualiza la copia creada
+
+
+  Permisos
+
+   ![permisoss](img/permisos.png)
+
+   copia.sh
+
+   ![SH COPIA](img/copia-sh.png)
+
+   Borrar los archivos
+
+   ![BORRAR](img/borrado.png)
+
+   Recuperar los archivos
+
+   ![Recuperar](img/recuperación.png)
