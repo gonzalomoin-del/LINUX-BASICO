@@ -146,3 +146,6 @@ Visualiza lo que hay dentro de fichero .bash_history
 ![histroial](img/cat-history.png)
 
 
+Mi promt ahora mismo es `heidi@gonzalo` ya que estoy en el usuario heidi dentro del servidor gonzalo
+
+![promt](img/pront.png)
