@@ -149,3 +149,7 @@ Visualiza lo que hay dentro de fichero .bash_history
 Mi promt ahora mismo es `heidi@gonzalo` ya que estoy en el usuario heidi dentro del servidor gonzalo
 
 ![promt](img/pront.png)
+
+ Accede al fichero .bashrc
+
+ ![cap](img/cap.png)
