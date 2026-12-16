@@ -199,5 +199,22 @@ Crear baseDatos con `mkdir`
 
    Mensajes de error
 
-   ![Mensajes-errores](img/sed.png)
+   ![empleados](img/empleados.png)
    
+   Combina los archivos nombres.txt y correos.txt 
+
+  ![salarios1](img/trabajadores-salarios1.png)
+
+   Combina los archivos trabajadores.txt y salarios.txt
+
+  ![awk](img/awk.png)
+
+   Muestra únicamente los nombres y salarios de los trabajadores
+
+  ![sort](img/sort.png)
+
+   Ordenados por salario
+
+  ![-F](img/-F.png)
+
+   Sueldos mayores a 1750€
