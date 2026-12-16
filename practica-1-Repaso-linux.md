@@ -277,3 +277,16 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 ## Modificación de index.html
 
    ![editado](img/editado.png)
+
+
+## Paquetes instalados
+
+![paquetes](img/paquetes.png)
+
+## Pequeño script
+
+![script](img/script.png)
+
+## Comprobación
+
+![comprobación](img/comprobación.png)
