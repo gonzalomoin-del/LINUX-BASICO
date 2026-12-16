@@ -220,3 +220,39 @@ Crear baseDatos con `mkdir`
    Sueldos mayores a 1750€
 
   ![-F](img/-F.png)
+
+# Instalación y puesta en marcha de un servidor web 
+
+  Localiza los archivos de configuración
+
+  ![cat](img/cat-source.png)
+
+  Actualiza la información de los paquetes disponibles
+
+  ![update](img/apt-update.png)
+
+   consulta de la descripción del paquete
+
+  ![policia](img/apt-policy.png)
+
+   Instalación el servidor web Apache
+
+  ![instalación](img/apt-instal.png)
+
+   Localización el archivo HTML 
+
+  ![html](img/html.png)
+
+  Prueba del HTML
+
+  ![prueba](img/prueba.png)
+
+  ![prueba](img/prueba-ok.png)
+
+   Detención del servicio Apache
+
+   ![system](img/system.png)
+
+   ![fallo](img/fallo.png)
+
+   ![arrancando](img/arrancado.png)
