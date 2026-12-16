@@ -1,5 +1,5 @@
 # LINUX-BASICO
-##Indice
-1. introduccion a linux
-2. resumen comandos basicos de linux
-3. practica-1-Repaso-linux.
+## Índice
+1. [Introducción a Linux](1.md)
+2. [Resumen de comandos básicos de Linux](2.md)
+3. [Práctica 1: Repaso Linux](practica-1-Repaso-linux.md)
