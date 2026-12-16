@@ -182,3 +182,21 @@ Crear baseDatos con `mkdir`
    Recuperar los archivos
 
    ![Recuperar](img/recuperación.png)
+
+   #Filtros
+
+   Nuestra las 5 primeras y ultimas lineas
+
+   ![5](img/55.png)
+
+   Averigua los registros
+   ![Registros](img/-C.png)
+
+   Registros relacionados con errores de conexión SSH.
+
+   ![error](img/error-ssh.png)
+
+   Mensajes de error
+
+   ![Mensajes-errores](img/sed.png)
+   
