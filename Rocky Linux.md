@@ -26,9 +26,16 @@
 
 ### Instalación individual
 
-Instalar nano con `
+Instalar nano con `dnf install -y nano`
 
+![Nano](img/instalacion-nano.png)
 
+![Nano](img/nano.png)
 
+![Nano](img/instalacion-wget.png)
 
+![Nano](img/wget.png)
 
+Eliminar nano con `dnf remove`
+
+![Nano](img/eliminar-nano.png)
