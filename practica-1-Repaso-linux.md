@@ -180,7 +180,7 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 
    ![Recuperar](img/recuperación.png)
 
-   # Filtros
+   # 6. Filtros
 
    ## Nuestra las 5 primeras y ultimas lineas
 
@@ -218,7 +218,7 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 
   ![-F](img/-F.png)
 
-# Instalación y puesta en marcha de un servidor web 
+# 8. Instalación y puesta en marcha de un servidor web 
 
   ## Localiza los archivos de configuración
 
@@ -253,7 +253,7 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
    ![fallo](img/fallo.png)
 
    ![arrancando](img/arrancado.png)
-
+# 9.Despliegue de una página web
   ## Descarga con wget
 
    ![descarga](img/descarga.png)
@@ -290,3 +290,17 @@ Para entrar como Heidi debemos salir con `exit` y volvemos a poner `shh heidi@19
 ## Comprobación
 
 ![comprobación](img/comprobación.png)
+
+# 10. Instalación de software desde repositorios externos 
+
+### Instalación
+
+![bro](img/browser.png)
+
+### Instalación de Brave en Debian y función de cada comando
+
+* `apt install -y curl`: instala `curl` de forma no interactiva para descargar el llavero y el archivo de repositorio.
+* `curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg`: descarga y guarda la clave pública de firma de Brave en `/usr/share/keyrings/`.
+* `curl -fsSLo /etc/apt/sources.list.d/brave-browser-release.sources https://brave-browser-apt-release.s3.brave.com/brave-browser.sources`: añade el archivo de fuente del repositorio oficial de Brave en `/etc/apt/sources.list.d/`.
+* `apt update`: actualiza los índices de paquetes de APT incluyendo el nuevo repositorio.
+* `apt install -y brave-browser`: instala el navegador `brave-browser` y sus dependencias.
