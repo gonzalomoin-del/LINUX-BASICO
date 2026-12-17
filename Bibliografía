@@ -1,89 +1,28 @@
-# Bibliografía y Referencias Documentales
+# Bibliografía
 
-Este documento recopila las fuentes oficiales, manuales técnicos y recursos web empleados durante el despliegue y personalización del servidor web en Debian 13, así como la documentación de referencia para la futura instalación y administración de Rocky Linux.
+## 1. Sistema operativo y administración (Debian)
+* The Debian Project. (s. f.). *Debian — El sistema operativo universal*. https://www.debian.org/
+* The Debian Project. (s. f.). *Documentación de Debian*. https://www.debian.org/doc/
+* The Debian Project. (s. f.). *Manual del administrador de Debian (The Debian Administrator's Handbook)*. https://debian-handbook.info/
 
-## 1. Sistema Operativo Base: Debian GNU/Linux
+## 2. Servidor web Apache HTTP Server
+* The Apache Software Foundation. (s. f.). *Apache HTTP Server Project*. https://httpd.apache.org/
+* The Apache Software Foundation. (s. f.). *Apache HTTP Server Documentation (Version 2.4)*. https://httpd.apache.org/docs/2.4/
 
-The Debian Project. (2025). Debian -- The Universal Operating System. Sitio oficial del proyecto Debian con información sobre versiones, seguridad y soporte.
+## 3. Utilidades de consola y línea de comandos
+* GNU Project. (s. f.). *GNU Wget*. https://www.gnu.org/software/wget/
+* GNU Project. (s. f.). *GNU nano*. https://www.nano-editor.org/
+* GNU Project. (s. f.). *GNU grep*. https://www.gnu.org/software/grep/
+* Info-ZIP. (s. f.). *Info-ZIP — UnZip*. http://infozip.sourceforge.net/UnZip.html
+* Free Software Foundation. (s. f.). *GNU Coreutils — ls, cp, rm, find*. https://www.gnu.org/software/coreutils/
 
-Disponible en: https://www.debian.org/
+## 4. Plantilla web y estándares HTML/CSS
+* FreeWebsiteTemplateZ. (s. f.). *Free CSS Website Templates*. http://www.freewebsitetemplatez.com/
+* Creative Commons. (s. f.). *Creative Commons Reconocimiento 3.0 Unported (CC BY 3.0)*. https://creativecommons.org/licenses/by/3.0/
+* Mozilla Developer Network (MDN). (s. f.). *HTML: Lenguaje de marcado de hipertexto*. https://developer.mozilla.org/es/docs/Web/HTML
+* Mozilla Developer Network (MDN). (s. f.). *CSS: Hojas de estilo en cascada*. https://developer.mozilla.org/es/docs/Web/CSS
 
-The Debian Project. (2025). Debian Documentation. Repositorio oficial de manuales de instalación, notas de lanzamiento y guía de referencia de Debian.
-
-Disponible en: https://www.debian.org/doc/
-
-The Debian Project. (2025). The Debian Administrator's Handbook. Manual de referencia para la administración de sistemas Debian y gestión de servicios en producción.
-
-Disponible en: https://debian-handbook.info/
-
-## 2. Servidor Web: Apache HTTP Server
-
-The Apache Software Foundation. (2025). Apache HTTP Server Project. Portal principal del servidor web Apache (apache2).
-
-Disponible en: https://httpd.apache.org/
-
-The Apache Software Foundation. (2025). Apache HTTP Server Version 2.4 Documentation. Documentación oficial sobre configuración de DocumentRoot (/var/www/html/), directivas y gestión del servicio.
-
-Disponible en: https://httpd.apache.org/docs/2.4/
-
-systemd Project. (2025). systemctl(1) — Linux manual page. Referencia oficial para la inspección y gestión de servicios del sistema (systemctl status apache2).
-
-Disponible en: https://www.freedesktop.org/software/systemd/man/latest/systemctl.html
-
-## 3. Utilidades de Consola y Gestión de Archivos (Linux)
-
-GNU Project. (2025). GNU Wget Manual. Documentación oficial de la herramienta de descarga de archivos desde línea de comandos (wget).
-
-Disponible en: https://www.gnu.org/software/wget/manual/
-
-GNU Project. (2025). GNU Coreutils Manual. Referencia técnica para comandos esenciales de manipulación de archivos y directorios (ls, cp, rm).
-
-Disponible en: https://www.gnu.org/software/coreutils/manual/
-
-GNU Project. (2025). GNU Grep Manual. Manual oficial para la búsqueda de patrones de texto en ficheros (grep).
-
-Disponible en: https://www.gnu.org/software/grep/manual/
-
-GNU Project. (2025). GNU nano Documentation. Guía de uso y atajos de teclado del editor de texto en terminal (nano).
-
-Disponible en: https://www.nano-editor.org/docs.php
-
-Info-ZIP / Linux Man Pages. (2025). unzip(1) — List, test and extract compressed files in a ZIP archive. Documentación sobre descompresión de paquetes .zip (unzip).
-
-Disponible en: https://manpages.debian.org/unstable/unzip/unzip.1.en.html
-
-Linux Man Pages. (2025). file(1) — Determine file type. Referencia para la identificación del formato real de ficheros descargados (file).
-
-Disponible en: https://manpages.debian.org/unstable/file/file.1.en.html
-
-## 4. Plantilla Web y Estándares de Desarrollo
-
-FreeWebsiteTemplateZ. (s.f.). Free CSS Website Templates (Plantilla Whitearctiq). Repositorio origen de la plantilla HTML/CSS desplegada en /var/www/html/.
-
-Disponible en: http://www.freewebsitetemplatez.com/
-
-Mozilla Developer Network (MDN). (2025). HTML: HyperText Markup Language. Referencia técnica estándar para la edición y validación de la estructura de index.html.
-
-Disponible en: https://developer.mozilla.org/en-US/docs/Web/HTML
-
-Mozilla Developer Network (MDN). (2025). CSS: Cascading Style Sheets. Referencia sobre hojas de estilo en cascada y carga de recursos visuales en navegadores web.
-
-Disponible en: https://developer.mozilla.org/en-US/docs/Web/CSS
-
-## 5. Próximo Entorno de Trabajo: Rocky Linux
-
-Rocky Enterprise Software Foundation (RESF). (2025). Rocky Linux Official Website. Portal principal de la distribución empresarial compatible con Red Hat Enterprise Linux (RHEL).
-
-Disponible en: https://rockylinux.org/
-
-Rocky Linux Documentation. (2025). Rocky Linux Documentation Portal. Centro oficial de guías de administración, redes, seguridad y despliegue de servicios.
-
-Disponible en: https://docs.rockylinux.org/
-
-Rocky Linux Documentation. (2025). Installation Guide. Guía paso a paso para la descarga de ISOs, particionado e instalación de Rocky Linux.
-
-Disponible en: https://docs.rockylinux.org/guides/installation/
-
-Rocky Linux Documentation. (2025). Apache Web Server (httpd) on Rocky Linux. Referencia para el despliegue equivalente de Apache en sistemas basados en RHEL/Rocky Linux (servicio httpd).
-
-Disponible en: https://docs.rockylinux.org/guides/web/apache_sites_enabled/
+## 5. Rocky Linux (instalación posterior)
+* Rocky Enterprise Software Foundation. (s. f.). *Rocky Linux — Sitio oficial*. https://rockylinux.org/
+* Rocky Enterprise Software Foundation. (s. f.). *Documentación oficial de Rocky Linux*. https://docs.rockylinux.org/
+* Rocky Enterprise Software Foundation. (s. f.). *Guía de instalación de Rocky Linux*. https://docs.rockylinux.org/guides/installation/
